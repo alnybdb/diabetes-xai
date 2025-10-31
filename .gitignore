@@ -1,0 +1,26 @@
+# Ignore virtual environments
+venv/
+backend/venv/
+backend/venv/Lib/site-packages/xgboost/lib/xgboost.dll
+.env
+
+# Ignore system / build files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore data or model files
+*.h5
+*.pkl
+*.csv
+*.db
+
+# Node or frontend stuff
+node_modules/
+dist/
+build/
+
+# IDE files
+.vscode/
+.idea/
