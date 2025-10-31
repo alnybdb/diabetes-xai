@@ -1,0 +1,688 @@
+/* Overall Layout */
+.App {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  padding: 10px;
+}
+
+/* Body Background */
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #74ABE2, #5563DE);
+  font-family: Arial, sans-serif;
+}
+
+/* App Header */
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+}
+
+/* Headings */
+h1, h2 {
+  color: #61dafb;
+}
+
+/* Home Page Styles */
+.home-container {
+  max-width: 800px;
+  margin: 50px auto;
+  background: #fff;
+  padding: 40px;
+  border-radius: 8px;
+  color: #333;
+  box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.home-buttons {
+  margin-top: 20px;
+}
+
+.home-btn {
+  display: inline-block;
+  margin: 0 10px;
+  padding: 10px 20px;
+  background-color: #61dafb;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.home-btn:hover {
+  background-color: #21a1f1;
+}
+
+/* Login & Signup Container Styles */
+.login-container,
+.signup-container {
+  max-width: 400px;
+  margin: 50px auto;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 30px;
+  border-radius: 8px;
+  color: #333;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
+.login-container h2,
+.signup-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.login-form div,
+.signup-form div {
+  margin-bottom: 15px;
+}
+
+.login-form label,
+.signup-form label {
+  display: inline-block;
+  width: 80px;
+}
+
+.login-form input,
+.signup-form input {
+  width: calc(100% - 90px);
+  padding: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Forgot & Reset Password Container Styles */
+.forgot-container,
+.reset-container {
+  max-width: 400px;
+  margin: 50px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  color: #333;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.forgot-container h2,
+.reset-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.forgot-form div,
+.reset-form div {
+  margin-bottom: 15px;
+}
+
+.forgot-form label,
+.reset-form label {
+  display: inline-block;
+  width: 80px;
+}
+
+.forgot-form input,
+.reset-form input {
+  width: calc(100% - 90px);
+  padding: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Dashboard Styles */
+.dashboard-container {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 20px;
+  color: #333;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #282c34;
+  padding: 20px;
+  color: #61dafb;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+/* Prediction Tool Container */
+.prediction-container {
+  max-width: 800px;
+  margin: 20px auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  color: #333;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Sections for Prediction Tool */
+.input-section,
+.result-section {
+  margin: 20px auto;
+  max-width: 800px;
+  text-align: left;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  color: #333;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+/* Organized Input Groups for Prediction */
+.input-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  align-items: flex-start;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  width: 150px;  /* Fixed width for each input group */
+}
+
+.input-group label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.input-group input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  -moz-appearance: textfield;
+}
+
+/* Remove number input spinners for WebKit & Firefox */
+input[type=number]::-webkit-outer-spin-button,
+input[type=number]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type=number] {
+  -moz-appearance: textfield;
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+  border: none;
+  padding: 10px 20px;
+  margin: 10px 5px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.submit-btn {
+  background-color: #61dafb;
+  color: #fff;
+}
+
+.submit-btn:hover {
+  background-color: #21a1f1;
+}
+
+.clear-btn {
+  background-color: #f44336;
+  color: #fff;
+}
+
+.clear-btn:hover {
+  background-color: #d32f2f;
+}
+
+.toggle-btn {
+  background-color: #4caf50;
+  color: #fff;
+}
+
+.toggle-btn:hover {
+  background-color: #388e3c;
+}
+
+/* Layout for result actions */
+.result-actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+/* Chart Container */
+.chart-container {
+  width: 100%;
+  margin: 20px 0;
+}
+
+/* Tooltip */
+.tooltip {
+  position: absolute;
+  text-align: center;
+  padding: 6px;
+  font: 12px sans-serif;
+  background: lightsteelblue;
+  border: 0;
+  border-radius: 8px;
+  pointer-events: none;
+}
+
+/* Message Styling */
+.message {
+  text-align: center;
+  margin-top: 15px;
+  color: #333;
+}
+
+/* Responsive Media Query */
+@media (max-width: 768px) {
+  .input-form {
+    flex-direction: column;
+  }
+}
+
+.shap-display {
+  margin-top: 15px;
+}
+
+.shap-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.shap-item {
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.shap-feature {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 5px;
+}
+
+.feature-name {
+  font-weight: bold;
+  color: #212529;
+}
+
+.impact-value {
+  font-family: monospace;
+  padding: 2px 5px;
+  border-radius: 3px;
+  font-size: 0.9em;
+}
+
+.impact-value.positive {
+  background-color: rgba(220, 53, 69, 0.1);
+  color: #dc3545;
+}
+
+.impact-value.negative {
+  background-color: rgba(40, 167, 69, 0.1);
+  color: #28a745;
+}
+
+.shap-bar-container {
+  height: 8px;
+  position: relative;
+  margin: 10px 0;
+  background-color: #f8f9fa;
+  border-radius: 4px;
+  overflow: hidden; /* Important: prevents bars from extending beyond container */
+}
+
+.shap-bar {
+  height: 100%;
+  position: absolute;
+  border-radius: 4px;
+  transition: width 0.5s ease;
+  top: 0;
+}
+
+.zero-line {
+  position: absolute;
+  left: 50%;
+  height: 100%;
+  width: 1px;
+  background-color: #6c757d;
+  opacity: 0.5;
+  z-index: 1; /* Make sure zero line appears above bars */
+}
+
+.shap-explanation {
+  font-size: 0.9em;
+  color: #6c757d;
+  font-style: italic;
+}
+
+.legend {
+  display: flex;
+  margin-top: 15px;
+  font-size: 0.85em;
+  justify-content: center;
+  gap: 20px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+}
+
+.legend-color {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  margin-right: 5px;
+  border-radius: 2px;
+}
+
+/* Add these to your App.css file as well */
+.advanced-details {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  border: 1px solid #e9ecef;
+}
+
+.error-message {
+  color: #721c24;
+  background-color: #f8d7da;
+  border-color: #f5c6cb;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+.note {
+  font-size: 0.85rem;
+  color: #6c757d;
+  font-style: italic;
+  margin-top: 15px;
+  padding-top: 10px;
+  border-top: 1px solid #e9ecef;
+}
+
+.risk-category {
+  display: block;
+  font-size: 1.2em;
+  margin: 10px 0;
+}
+
+.probability-bar-container {
+  height: 20px;
+  background-color: #f0f0f0;
+  border-radius: 10px;
+  margin: 15px 0;
+  position: relative;
+  overflow: hidden;
+  box-shadow: inset 0 1px 3px rgba(0,0,0,0.2);
+}
+
+.probability-bar {
+  height: 100%;
+  background: linear-gradient(90deg, 
+    #28a745 0%, 
+    #ffc107 40%, 
+    #fd7e14 60%, 
+    #dc3545 80%
+  );
+  border-radius: 10px;
+  transition: width 0.5s ease-in-out;
+}
+
+.probability-label {
+  position: absolute;
+  top: 0;
+  right: 10px;
+  line-height: 20px;
+  color: #333;
+  font-weight: bold;
+  font-size: 0.9em;
+  text-shadow: 0 0 2px white;
+}
+
+/* LIME Visualizer styles */
+.lime-visualizer {
+  margin: 20px 0;
+  padding: 15px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.lime-bars-container {
+  margin-top: 20px;
+}
+
+.lime-bar-item {
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.lime-feature-info {
+  display: flex;
+  align-items: baseline;
+  margin-bottom: 5px;
+}
+
+.lime-feature-name {
+  font-weight: bold;
+  margin-right: 8px;
+}
+
+.lime-condition {
+  font-family: monospace;
+  color: #6c757d;
+  font-size: 0.9em;
+}
+
+.lime-bar-wrapper {
+  display: flex;
+  align-items: center;
+  height: 25px;
+  margin: 8px 0;
+}
+
+.lime-bar-container {
+  height: 100%;
+  width: 100%;
+  position: relative;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.lime-bar-container.positive {
+  background-color: rgba(220, 53, 69, 0.1);
+}
+
+.lime-bar-container.negative {
+  background-color: rgba(40, 167, 69, 0.1);
+}
+
+.lime-bar {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.5s ease-in-out;
+}
+
+.lime-bar-container.positive .lime-bar {
+  background-color: #dc3545;
+}
+
+.lime-bar-container.negative .lime-bar {
+  background-color: #28a745;
+}
+
+.lime-value {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-weight: bold;
+  font-size: 0.9em;
+  color: #333;
+}
+
+.lime-explanation {
+  font-size: 0.9em;
+  color: #6c757d;
+  margin-top: 5px;
+}
+
+.lime-legend {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 15px;
+  padding-top: 10px;
+  border-top: 1px solid #e9ecef;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  font-size: 0.9em;
+}
+
+.legend-color {
+  display: inline-block;
+  width: 15px;
+  height: 15px;
+  margin-right: 5px;
+  border-radius: 3px;
+}
+
+.legend-item.positive .legend-color {
+  background-color: #dc3545;
+}
+
+.legend-item.negative .legend-color {
+  background-color: #28a745;
+}
+
+/* SHAP Display styles */
+.shap-display {
+  margin-top: 15px;
+}
+
+.shap-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.shap-item {
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.shap-feature {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 5px;
+}
+
+.feature-name {
+  font-weight: bold;
+  color: #212529;
+}
+
+.impact-value {
+  font-family: monospace;
+  padding: 2px 5px;
+  border-radius: 3px;
+  font-size: 0.9em;
+}
+
+.impact-value.positive {
+  background-color: rgba(220, 53, 69, 0.1);
+  color: #dc3545;
+}
+
+.impact-value.negative {
+  background-color: rgba(40, 167, 69, 0.1);
+  color: #28a745;
+}
+
+.shap-bar-container {
+  height: 8px;
+  position: relative;
+  margin: 10px 0;
+  background-color: #f8f9fa;
+  border-radius: 4px;
+}
+
+.shap-bar {
+  height: 100%;
+  position: absolute;
+  border-radius: 4px;
+  transition: width 0.5s ease;
+}
+
+.zero-line {
+  position: absolute;
+  left: 50%;
+  height: 100%;
+  width: 1px;
+  background-color: #6c757d;
+  opacity: 0.5;
+}
+
+.shap-explanation {
+  font-size: 0.9em;
+  color: #6c757d;
+  font-style: italic;
+}
+
+.legend {
+  display: flex;
+  margin-top: 15px;
+  font-size: 0.85em;
+  justify-content: center;
+  gap: 20px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+}
+
+.legend-color {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  margin-right: 5px;
+  border-radius: 2px;
+}
+
+/* Error Message Styling */
+.error-message {
+  color: #721c24;
+  background-color: #f8d7da;
+  border-color: #f5c6cb;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+.note {
+  font-size: 0.85rem;
+  color: #6c757d;
+  font-style: italic;
+  margin-top: 15px;
+  padding-top: 10px;
+  border-top: 1px solid #e9ecef;
+}

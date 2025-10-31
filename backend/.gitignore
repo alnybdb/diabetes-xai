@@ -1,0 +1,5 @@
+# Ignore virtual environments
+venv/
+backend/venv/
+backend/venv/Lib/site-packages/xgboost/lib/xgboost.dll
+.env
