@@ -1,7 +1,9 @@
 # Ignore virtual environments
 venv/
 backend/venv/
+backend/__pycache__/
 backend/venv/Lib/site-packages/xgboost/lib/xgboost.dll
+backend/.env
 .env
 
 # Ignore system / build files
